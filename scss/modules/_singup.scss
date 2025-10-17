@@ -1,0 +1,53 @@
+.signup {
+    padding: 50px;
+    @include Display($item:center , $JC:space-between, $GAP: 0px);
+    background-image: url("/images/singup-bg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+.singup__content--wrapper {
+    width: 498px;
+}
+.singup__email--text {
+    @include Display($item:center , $JC:start, $GAP: 10px);
+    margin-bottom: 30px;
+
+}
+.singup__email--title {
+    @include TextStlye($FW:400, $FS:30px , $LH:35px,$LS:0% ,$Clr:$clr-navlink, $MB: 0px);   
+
+}
+.singup__text {
+    width: 498px;
+    @include TextStlye($FW:400, $FS:18px , $LH:24px,$LS:0% ,$Clr:$clr-navlink, $MB: 24px);  
+
+}
+.singup__input {
+    @include TextStlye($FW:400, $FS:12px , $LH:20px,$LS:0% ,$Clr:$clr-input, $MB: 31px);  
+    width: 500px;
+    padding: 15px 0 15px 16px;
+    border-radius: px;
+    border: 1px solid black;
+
+}
+.singup__button {
+    @include Display($item:center , $JC:start, $GAP: 10px);
+
+}
+.singup__btn--submit {
+    @include BtnStyle($BC:$clr-yellow,$CLR:$clr-black);
+    &:hover{
+        color: $clr-yellow;
+        background-color: transparent;
+        border: 1px solid $clr-yellow;
+    }
+    &:active{
+        opacity: 0.5;
+    }
+
+}
+.singup__button--text {
+    @include TextStlye($FW:400, $FS:12px , $LH:20px,$LS:0% ,$Clr:$clr-input, $MB: 0px);  
+
+}

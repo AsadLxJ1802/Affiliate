@@ -1,0 +1,39 @@
+.work-section {
+    padding-bottom:100px;
+}
+.work__title{
+    @include TextStlye($FW:400, $FS:38px , $LH:40px,$LS:0% ,$Clr:$clr-navlink, $MB: 33px)    
+}	
+.work__content-wrapper{
+    @include Display($item:start , $JC:space-between, $GAP: 40px);
+}
+.work__left-part{
+    width: 555px;
+}
+.work__subtitle{
+    @include TextStlye($FW:400, $FS:30px , $LH:35px,$LS:0% ,$Clr:$clr-navlink, $MB: 13px)    
+} 
+.work__text{
+    @include TextStlye($FW:400, $FS:15px , $LH:20px,$LS:0% ,$Clr:$clr-navlink, $MB: 74px)    
+} 
+.work__item{
+    @include Display($item:center , $JC:space-between, $GAP: 15px);
+    margin-bottom: 20px;
+}
+.work__subtext{
+    @include TextStlye($FW:400, $FS:18px , $LH:25px,$LS:0% ,$Clr:$clr-navlink, $MB: 20px);
+        
+}
+.work__icon{
+    @include Display($item:center, $JC:start, $GAP: 4px);
+}
+.work__icon--text{
+    @include TextStlye($FW:400, $FS:16px , $LH:20px,$LS:0% ,$Clr:$clr-navlink, $MB: 0px);
+    &:hover{
+        color: $clr-green;
+    }
+    &:active{
+        opacity: 0.5;
+    }
+
+}

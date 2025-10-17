@@ -1,0 +1,90 @@
+.site-footer{
+    background-color: #F7F9FA;
+    padding: 59px 0;
+}
+.footer__content-wrapper{
+    margin-bottom: 59px;
+    @include Display($item:center , $JC:space-between, $GAP: 10px);
+}
+.footer__left--wrapper {
+    width: 356px;
+    height: 406px;
+}
+.footer__site {
+    margin-bottom: 19px;
+}
+.footer__text {
+    @include TextStlye($FW:400, $FS:16px , $LH:20px,$LS:0% ,$Clr:$clr-navlink, $MB: 0px);   
+
+}
+.footer__text--bold {
+    font-weight: bold;
+}
+.footer_title {
+    @include TextStlye($FW:400, $FS:30px , $LH:35px,$LS:0% ,$Clr:$clr-navlink, $MB: 11px);   
+}
+.footer__center--content {
+    @include Display($item:center , $JC:start, $GAP: 9px);
+    @include TextStlye($FW:400, $FS:16px , $LH:18px,$LS:0% ,$Clr:$clr-navlink, $MB: 20px);   
+}
+.footer__right--wrapper {
+    width: 356px;
+    height: 406px;
+}
+.footer__title {
+    @include TextStlye($FW:400, $FS:30px , $LH:35px,$LS:0% ,$Clr:$clr-navlink, $MB: 11px);   
+
+
+}
+.footer__form{
+    display: flex;
+    margin-bottom: 19px;
+}
+.footer_input {
+    width: 250px;
+    padding: 15px 0 15px 5px;
+    border-radius: 5px 0 0 5px;
+    border: 1px solid black;
+    border-right: none;
+}
+.footer__buttum{
+    padding: 15px 20px;
+    background-color: $clr-buttun;
+    border-radius: 0 5px 5px 0;
+    color: $clr-white;
+    border: none;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-left: none;
+
+}
+.footer__item{
+    margin-bottom: 7px;
+}
+.footer__link {
+    @include TextStlye($FW:400, $FS:16px , $LH:20px,$LS:0% $clr-navlink, $MB: 7px);
+    
+}
+.footer__line{
+    margin-top: 19px;
+    border-top: 1px solid black;
+}
+.footer__text {
+    margin-top: 20px;
+    @include TextStlye($FW:400, $FS:16px , $LH:20px,$LS:0% ,$Clr:$clr-navlink, $MB: 0px);   
+    
+}
+
+.footer-botton-wrapper {
+    @include Display($item:center , $JC:space-between, $GAP: 0px);
+    border-top: 1px solid black;
+    
+}
+.footer-botton-list {
+    margin-top: 20px;
+    @include Display($item:center , $JC:space-between, $GAP: 2px);
+}
+
+.footer-botton-link {
+    @include TextStlye($FW:400, $FS:12px , $LH:20px,$LS:0% ,$Clr:$clr-navlink, $MB: 0px);   
+}

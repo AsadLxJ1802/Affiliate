@@ -1,0 +1,38 @@
+.hero-section{
+    padding: 60px 0 80px;
+}
+.hero{
+    padding: 50px;
+    background-color: #E3EBF1;
+    border-radius: 10px;
+    @include Display($item:center , $JC:space-between, $GAP: 0px);
+}
+.hero__content-wrapper{
+    width: 500px;
+}
+.hero__caption{
+    @include TextStlye($FW:400, $FS:18px , $LH:25px,$LS:0% ,$Clr:$clr-green, $MB: 8px)    
+
+}
+.hero__title{
+    @include TextStlye($FW:400, $FS:47px , $LH:52px,$LS:0% ,$Clr:$clr-navlink, $MB: 22px)    
+
+}
+.hero__text{
+    @include TextStlye($FW:400, $FS:18px , $LH:25px,$LS:0% ,$Clr:$clr-text, $MB: 25px)    
+
+}
+.hero__text--bold{
+    font-weight: bold;
+}
+.hero__btn{
+    @include BtnStyle($BC:$clr-green,$CLR:$clr-white);
+    &:hover{
+        color: $clr-green;
+        background-color: transparent;
+        border: 1px solid $clr-green;
+    }
+    &:active{
+        opacity: 0.5;
+    }
+}

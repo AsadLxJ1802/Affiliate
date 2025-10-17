@@ -1,0 +1,26 @@
+@mixin Display($item , $JC, $GAP){
+    display:flex;
+    align-items: $item;
+    justify-content: $JC;
+    gap: $GAP ;
+}
+
+@mixin TextStlye($FW, $FS , $LH,$LS ,$Clr , $MB){
+    font-weight: $FW;
+    font-size: $FS;
+    line-height: $LH;
+    letter-spacing: $LS;
+    color: $Clr;
+    margin-bottom: $MB;
+    transition: all 0.3s;
+}
+@mixin BtnStyle($BC,$CLR){
+    padding: 15px;
+    background-color: $BC;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    @include TextStlye($FW:400px, $FS: 15px, $LH: 20px,$LS: 0% ,$Clr:$CLR , $MB :0px);
+    border: 1px solid transparent;
+
+}

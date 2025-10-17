@@ -1,0 +1,26 @@
+.viewlist {
+    @include Display($item:center , $JC:space-between, $GAP: 0px);
+    padding: 30px;
+    background-image: url("/images/viwlist-bg.png");
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+.viewlist__wrapper {
+    @include Display($item:center , $JC:start, $GAP: 12px);
+}
+.viewlist__wrapper--title {
+    @include TextStlye($FW:400, $FS:28px , $LH:32px,$LS:0% ,$Clr:$clr-navlink, $MB: 0px)    
+}
+.viewlist__btn {
+    @include BtnStyle($BC:$clr-green,$CLR:$clr-white);
+    &:hover{
+        color: $clr-green;
+        background-color: transparent;
+        border: 1px solid $clr-green;
+    }
+    &:active{
+        opacity: 0.5;
+    }
+
+}

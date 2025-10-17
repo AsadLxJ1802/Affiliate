@@ -1,0 +1,35 @@
+.product {
+    padding: 97px 0;
+}
+.product__title {
+    @include TextStlye($FW:400, $FS:38px , $LH:30px,$LS:0% ,$Clr:$clr-navlink, $MB: 33px); 
+
+}
+.product__content--wrapper {
+    @include Display($item:center , $JC:space-between, $GAP: 0px);
+}
+.product__wrapper--part {
+    width: 357px;
+}
+.praduct-content--text{
+    background-color: rgb(245, 245, 245);
+    padding: 23px 32px 38px 25px;
+    margin-bottom: 40px;
+}
+.praduct__subtitle {
+    @include TextStlye($FW:400, $FS:30px , $LH:35px,$LS:0% ,$Clr:$clr-navlink, $MB: 13px); 
+}
+.praduct__text {
+    width: 299px;
+    @include TextStlye($FW:400, $FS:15px , $LH:20px,$LS:0% ,$Clr:$clr-navlink, $MB: 0px);  
+}
+.praduct__icon{
+    @include TextStlye($FW:400, $FS:16px , $LH:20px,$LS:0% ,$Clr:$clr-navlink, $MB: 0px); 
+    &:hover{
+        color: $clr-green;
+    }
+    &:active{
+        opacity: 0.5;
+    }
+
+}

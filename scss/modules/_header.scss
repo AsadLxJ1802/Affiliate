@@ -1,0 +1,34 @@
+.site-header{
+    padding: 15px 0;
+    box-shadow: 0 1px 8px 0 #536D7A4A;
+    border-bottom: 1px solid #D8D8D8;
+}
+
+.header{
+    @include  Display($item:center , $JC: space-between, $GAP: 0px)
+}
+
+.header__left-part{
+    @include  Display($item:center , $JC: start, $GAP: 30px)
+
+}
+.header__logo-link{
+    display: inline-block;
+}
+.navbar__list{
+    @include  Display($item:center , $JC: start, $GAP: 41px);
+
+}
+.navbar__link , .header__auth{
+    @include  Display($item:center , $JC: start, $GAP: 12px);
+    @include TextStlye($FW:400, $FS:14px , $LH:20px,$LS:0% ,$Clr:$clr-navlink, $MB: 0px) ;   
+    &:hover{
+        color: $clr-green;
+    }
+}
+
+.header__auth{
+    background-color: transparent;
+    border: none;
+    font-family: "Raleway", sans-serif;
+}
